@@ -1,0 +1,4 @@
+1:A:Which Malaysian dish originated from Kelantan and Terengganu and is traditionally served with blue-coloured rice?:Nasi Kerabu:Nasi Lemak:Char Kuey Teow:Satay:None
+2:A:Which Malaysian noodle dish is strongly associated with Penang and cooked in a sour tamarind-based fish broth?:Asam Laksa:Pan Mee:Roti Telur:Kuey Teow Soup:None
+3:C:What is this sweet malaysian dessert?:Cendol:Ais Kacang:Bubur Cha Cha:Pisang Goreng:BuburChaCha.png
+4:B:What is this malaysian dish?:Roti Canai:Nasi Lemak:Char Kuey Teow:Satay:NasiLemak.png

@@ -1,0 +1,6 @@
+Name	Q1	Q2	Q3	Q4	Score	Percentage
+Irfaan	A	B	C	B	3	75.0%
+john	B	A	B	B	2	50.0%
+Hossen	C	B	C	B	2	50.0%
+Doe	A	A	C	B	4	100.0%
+Mia	C	D	B	C	0	0.0%
